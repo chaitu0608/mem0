@@ -42,3 +42,8 @@ Only the upstream owners' own project setup was left out: their CI and release w
 git clone https://github.com/mem0ai/mem0.git upstream && git -C upstream checkout cae3d8cda89437863e047a311688d7f44cceef60
 diff -rq --exclude=.git upstream .
 ```
+## Not included
+
+| Path | Why |
+|---|---|
+| `evaluation` | A git submodule upstream (a pointer to another repository), not files in this repository. Clone upstream with `--recurse-submodules` to get it. |
